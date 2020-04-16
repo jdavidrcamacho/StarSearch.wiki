@@ -1,6 +1,10 @@
 # Welcome to the wiki of StarSearch
 
+<img align="right" width="180" height="180" src="https://i.imgur.com/yhIts2Y.png">
 
 **StarSearch** is a simple python package that allows you to determine if there is public spectra of a given star in ESO archives available to download.
 
-![](https://i.imgur.com/yhIts2Y.png)
+The following pages on this wiki should give you an idea on what this package is capable of.
+
+Have fun!
+
