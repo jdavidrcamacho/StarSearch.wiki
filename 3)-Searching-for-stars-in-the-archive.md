@@ -1,0 +1,1 @@
+Once you've done the steps in the previous page, you are ready to star searching for stars.
