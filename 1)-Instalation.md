@@ -10,4 +10,4 @@ Or download the unstable version's repository and using the computer terminal yo
 
 Personally I think the repository version works pretty well, so I recommend that one as it will always be a few steps ahead of the version available on pypi.
 
-I am working to release a new version on pypi since the current one was released on February 27, 2020.
+I am working to always release news versions on pypi. The current one (vO.2) was released on April 16, 2020.
