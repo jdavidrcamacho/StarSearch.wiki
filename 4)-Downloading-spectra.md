@@ -1,1 +1,1 @@
-To
+The easiest way to download all spectra of a given star is 
