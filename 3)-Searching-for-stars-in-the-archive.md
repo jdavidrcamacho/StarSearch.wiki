@@ -1,1 +1,45 @@
-Once you've done the steps in the previous page, you are ready to star searching for stars.
+Once you've done the steps in the previous page, you are ready to star searching for stars. I will not explain all the functions StarSearch has and focus only on the main ones. The documentation of each function is fairly explicit and straightforward (I think) for you to understand what they do.
+
+So lets have a look on what we can find out about **CoRoT-7**.
+
+If you type
+
+     user.searchStar('CoRoT-7')
+
+You should have as a result something like
+
+     <Table length=185>
+          ARCFILE               Object    ... REFERENC
+           str27                str13     ...  int64  
+     --------------------------- ------------- ... --------
+     ADP.2014-09-23T11:04:54.053 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:55:13.220 LRa01_E2_0165 ...       --
+     ADP.2014-09-23T11:03:06.897 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:52:24.633 LRa01_E2_0165 ...       --
+     ADP.2014-09-23T11:04:54.830 LRa01_E2_0165 ...       --
+     ADP.2014-09-23T11:01:08.550 LRa01_E2_0165 ...       --
+     ADP.2014-09-18T12:12:04.793 LRa01_E2_0165 ...       --
+     ADP.2014-09-23T11:03:43.113 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:53:55.047 LRa01_E2_0165 ...       --
+     ADP.2014-09-18T12:10:30.393 LRa01_E2_0165 ...       --
+          ... ...      ...
+     ADP.2014-09-23T11:02:07.987 LRa01_E2_0165 ...       --
+     ADP.2014-09-23T11:00:56.547 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:53:17.793 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:54:51.453 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:50:59.620 LRa01_E2_0165 ...       --
+     ADP.2014-09-26T16:53:29.547 LRa01_E2_0165 ...       --
+     ADP.2016-09-26T07:15:34.541       CoRoT-7 ...       --
+     ADP.2016-09-26T07:15:34.547       CoRoT-7 ...       --
+     ADP.2016-09-26T07:15:34.551       CoRoT-7 ...       --
+     ADP.2016-09-26T07:15:34.557       CoRoT-7 ...       --
+
+This is a table will all the spectra StarSearch found on ESO. It found 185 spectra to be more precise. Is this all the spectra available? Well most probably it will not be. Our package only searches for spectra of HARPS, FEROS and ESPRESSO spectrographs. If other instruments have observed it it will not be included in this search.
+
+The `searchStar` function has other parameters that you can enter to improve your search. 
+
+- `instrument` allows you to select wich instrument you want to search for `instrument = 'HARPS'` will give all the results of HARPS.
+
+- `date` allows you to search for only spectra made available past a certain date, by default we set it to `date = '1990-01-23'`.
+
+- `SNR` allows you to search for spectra with signal-to-noise ratio higher that the SNR value, by default `SNR = 1`.
