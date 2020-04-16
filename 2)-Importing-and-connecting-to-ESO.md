@@ -14,6 +14,6 @@ The `ESOquery` is our main class and from it with can connect to the ESO server 
 
      user = ESOquery('YourEsoUserName')
 
-Following this the password of your ESO account is asked and you just need to enter it and your ready to go. 
+Following this the password of your ESO account is asked and you just need to enter it and your ready to go. In some cases it might ask you the computer password first and then the ESO account password.
 
 Attention that to use this package you need to have an account on ESO! You can make one [here](https://www.eso.org/UserPortal/registration).
