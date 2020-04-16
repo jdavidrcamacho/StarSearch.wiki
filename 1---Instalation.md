@@ -1,13 +1,13 @@
-AS you probably have already seen in the repository main page StarSearch can be installed by two ways
+As you probably have already seen in the repository main page, StarSearch can be installed by two ways.
 
 You can install the stable version with pip:
 
     $ pip install starsearch
 
-Or download the unstable version's repository and in the terminal type:
+Or download the unstable version's repository and using the computer terminal you can type:
 
     $ python setup.py develop
 
 Personally I think the repository version works pretty well, so I recommend that one as it will always be a few steps ahead of the version available on pypi.
 
-I am working to release a new version on pypi as the current one was released on February 27, 2020.
+I am working to release a new version on pypi since the current one was released on February 27, 2020.
