@@ -12,4 +12,4 @@ Another useful function is the 'getFILEdata' function. This allows you to given 
 
      user.getFILEdata('file.txt', header = 1)
 
-will read the 'file.txt' (the stars should be the first column!), use the first line as header and download the spectra it found from thEm. The is of course options for the `downloadPath`, `date`, and `SNR` in this function as well.
+will read the 'file.txt' (the stars should be the first column!), use the first line as header and download the spectra it found from them. The is of course options for the `downloadPath`, `date`, and `SNR` in this function as well.
