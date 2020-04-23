@@ -1,8 +1,8 @@
-The easiest way to download all spectra of a given star is using the function `getALLdata`. Again using CoRoT-7 as example with
+The easiest way to download all spectra of a given star is using the function `getALLdata`. Again using CoRoT-7 as an example with
 
      user.getALLdata('CoRoT-7')
 
-it should download all the spectra found to you astroquery cache folder (not very usefull). To solve this you can include other parameters in the function
+it should download all the spectra found to you astroquery cache folder (not very useful). To solve this you can include other parameters in the function
 
      user.getALLdata('CoRoT-7', downloadPath = '/home/user/spectrafolder', date = '2015-01-23', SNR = 50)
 
