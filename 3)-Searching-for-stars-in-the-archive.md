@@ -44,6 +44,16 @@ The `searchStar` function has other parameters that you can enter to improve you
 
 - `SNR` allows you to search for spectra with a signal-to-noise ratio higher than the SNR value, by default `SNR = 1`.
 
+For a quick search for how many public reduced spectra are available, you can use for example
+
+     user.searchInstrumentSpectra('CoRoT-7', instrument='HARPS')
+
+Giving you the result of 
+
+      {'HARPS': 181}
+
+Meaning that there are 181 spectra files from HARPS public and available to download.
+
 Another function that might come in handy is the `summaryStar`, this gives you a broader picture of the spectra available. In CoRoT-7 case typing
 
      user.summaryStar('CoRoT-7')
@@ -52,17 +62,14 @@ will give you back
 
      *** SUMMARY of CoRoT-7 ***
      Total number of spectra found: 185
-     FEROS spectra: 4 | SNR Quadratic Sum: 118.40891013770882
-     HARPS spectra: 181 | SNR Quadratic Sum: 490.88167617054114
 
+     FEROS spectra: 4 | SNR Quadradratic Sum: 118.40891013770882
      Maximum SNR: 60.7
-     Observation date: 2011-12-19T03:41:18.360
-     Instrument: FEROS
-     File name: ADP.2016-09-26T07:15:34.557 
+     Minimum SNR: 56.0
 
+     HARPS spectra: 181 | SNR Quadradratic Sum: 490.88167617054114
+     Maximum SNR: 51.3
      Minimum SNR: 11.4
-     Observation date: 2008-12-31T04:52:32.606
-     Instrument: HARPS
-     File name: ADP.2014-09-18T12:16:57.267 
+
 
 There is also a `summaryList` function that when you enter a text file will a bunch of stars it gives you a summary of all of them. 
