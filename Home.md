@@ -1,4 +1,4 @@
-# Welcome to the wiki of StarSearch
+## Welcome to the wiki of StarSearch
 
 <img align="right" width="180" height="180" src="https://i.imgur.com/yhIts2Y.png">
 
